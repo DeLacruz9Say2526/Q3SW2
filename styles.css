@@ -1,0 +1,65 @@
+#mdiv{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 20px;
+    width: 800px;
+    height: 150px;
+}
+
+#buttons{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+#brands{
+    background-color: rgb(23, 23, 23, 0.7);
+    color: white;
+    width: 500px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 200px;
+    margin-bottom: 20px;
+
+}
+
+#ED{
+    margin-top: 15px;
+}
+
+#vlogo{
+    width: 300px;
+    height: 100px;
+}
+
+#SL{
+    background-color: rgb(23, 23, 23, 0.7);
+    color: white;
+    width: 500px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 470px;
+    margin-bottom: 20px;
+
+}
+
+#Mdiv2{
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    margin-bottom: 50px;
+}
+
+body{
+    background-image: url('https://img.freepik.com/free-vector/monochrome-realistic-liquid-effect-background_474888-7310.jpg?semt=ais_user_personalization&w=740&q=80');
+    background-size: cover;
+}
+
